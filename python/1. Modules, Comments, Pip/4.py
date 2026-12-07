@@ -1,8 +1,9 @@
 '''
 > Date Created: 02/07/2025
+> Dates of Update: 07/12/2026
 > Author: Ishaan Rastogi
 > Purpose: To print the contents of a directory using os module.
-> Operating System: This is only for Windows OS, it may or may not work on other OS
+> Operating System: This is only for Windows & Mac OS, it may or may not work on other OS
 > Program Status: 100% Working
 
 NOTES- os is a built-in module in Python, no need to install it.

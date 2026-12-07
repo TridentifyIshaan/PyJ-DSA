@@ -1,8 +1,9 @@
 '''
 > Date Created: 31/07/2025
+> Dates of Update: 07/12/2026
 > Author: Ishaan Rastogi
 > Purpose: To generate multiplication tables from 2 to 20 and write it to the different files. Place these files in a folder.
-> Operating System: This is only for Windows OS, it may or may not work on other OS
+> Operating System: This is only for Windows & Mac OS, it may or may not work on other OS
 > Program Status: 100% Working
 '''
 

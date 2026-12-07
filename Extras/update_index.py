@@ -1,8 +1,9 @@
 '''
 > Date Created: 18/04/2026
+> Dates of Update: 07/12/2026
 > Author: Ishaan Rastogi
 > Purpose: Script to quickly update the Quick Index in README.md
-> Operating System: This is only for Windows OS, it may or may not work on other OS
+> Operating System: This is only for Windows & Mac OS, it may or may not work on other OS
 > Program Status: 100% Working
 
 NOTES-
@@ -15,9 +16,29 @@ import os
 import re
 from pathlib import Path
 
+def _extract_latest_date(raw_updates):
+    """Return the most recent date string found in a Dates of Update value."""
+    candidates = re.findall(r'\d{1,4}[-/]\d{1,2}[-/]\d{1,4}', raw_updates)
+    if not candidates:
+        return "N/A"
+
+    def sort_key(date_str):
+        tokens = re.split(r'[-/]', date_str)
+        parts = [int(p) for p in tokens]
+        # Support YYYY/MM/DD and DD/MM/YYYY (default)
+        if len(tokens[0]) == 4:
+            return (parts[0], parts[1], parts[2])
+        return (parts[2], parts[1], parts[0])
+
+    try:
+        return max(candidates, key=sort_key)
+    except (ValueError, IndexError):
+        return candidates[-1]
+
 def parse_file(filepath):
     purpose = "N/A"
     date_created = "N/A"
+    latest_update = "N/A"
     
     try:
         with open(filepath, 'r', encoding='utf-8') as f:
@@ -31,10 +52,18 @@ def parse_file(filepath):
             date_match = re.search(r'(?:>\s*Date Created:|Date:)\s*([\d\-/]+)', content, re.IGNORECASE)
             if date_match:
                 date_created = date_match.group(1).strip()
+
+            update_match = re.search(
+                r'(?:>\s*(?:Dates? of Update|Latest Update):|(?:Dates? of Update|Latest Update):)[ \t]*(.*)',
+                content,
+                re.IGNORECASE,
+            )
+            if update_match:
+                latest_update = _extract_latest_date(update_match.group(1).strip())
     except Exception:
         pass
             
-    return purpose, date_created
+    return purpose, date_created, latest_update
 
 def natural_key(text):
     """
@@ -82,17 +111,17 @@ def get_markdown_for_dir(base_dir_path, ext_list, project_root):
             
         group_files = sorted(grouped_files[group], key=lambda f: natural_key(f.name))
         
-        table = "| S. No. | File Name | Purpose | Date |\n| --- | --- | --- | --- |\n"
+        table = "| S. No. | File Name | Purpose | Date Created | Latest Update |\n| --- | --- | --- | --- | --- |\n"
         s_no = 1
         for f_path in group_files:
-            purpose, date = parse_file(f_path)
+            purpose, date_created, latest_update = parse_file(f_path)
             display_name = f_path.name
             
             # Absolute to relative URL format for correct Markdown hyperlink
             rel_path = str(f_path.relative_to(project_root))
             link = rel_path.replace('\\', '/').replace(" ", "%20")
             
-            table += f"| {s_no} | [{display_name}]({link}) | {purpose} | {date} |\n"
+            table += f"| {s_no} | [{display_name}]({link}) | {purpose} | {date_created} | {latest_update} |\n"
             s_no += 1
             
         output += table + "\n"

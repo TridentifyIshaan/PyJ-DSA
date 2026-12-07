@@ -1,8 +1,9 @@
 '''
 > Date Created: 03/08/2025
+> Dates of Update: 07/12/2026
 > Author: Ishaan Rastogi
 > Purpose: Write a program to find out the line number where python is present from ques 6.
-> Operating System: This is only for Windows OS, it may or may not work on other OS
+> Operating System: This is only for Windows & Mac OS, it may or may not work on other OS
 > Program Status: 100% Working
 '''
 

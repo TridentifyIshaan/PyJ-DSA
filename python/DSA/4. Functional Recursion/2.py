@@ -1,9 +1,9 @@
 '''
 > Date Created: 15/09/2026
-> Dates of Update: 
+> Dates of Update: 07/12/2026
 > Author: Ishaan Rastogi
 > Purpose: To reverse a list/array using recursion
-> Operating System: This is only for Windows OS, it may or may not work on other OS
+> Operating System: This is only for Windows & Mac OS, it may or may not work on other OS
 > Program Status: 100% Working
 '''
 
@@ -21,3 +21,4 @@ def reverseArr(num, l, r):
     func(num, l, r) # calling the function into an another function
     return num
 print(reverseArr(num, 2, 5))
+print(reverseArr(num, l, r))

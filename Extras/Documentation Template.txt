@@ -1,5 +1,6 @@
 > Date Created: 
+> Dates of Update:
 > Author: Ishaan Rastogi
 > Purpose: 
-> Operating System: This is only for Windows OS, it may or may not work on other OS
+> Operating System: This is only for Windows & Mac OS, it may or may not work on other OS
 > Program Status: 100% Working

@@ -1,8 +1,9 @@
 '''
 > Date Created: 18/07/2025
+> Dates of Update: 07/12/2026
 > Author: Ishaan Rastogi
 > Purpose: To write a python program to find the largest of 4 numbers entered by the user.
-> Operating System: This is only for Windows OS, it may or may not work on other OS
+> Operating System: This is only for Windows & Mac OS, it may or may not work on other OS
 > Program Status: 100% Working
 '''
 

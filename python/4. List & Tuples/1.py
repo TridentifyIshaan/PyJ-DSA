@@ -1,8 +1,9 @@
 '''
 > Date Created: 25/04/2026
+> Dates of Update: 07/12/2026
 > Author: Ishaan Rastogi
 > Purpose: To demonstrate the use of lists in Python, including their properties, methods, and operations.
-> Operating System: This is only for Windows OS, it may or may not work on other OS
+> Operating System: This is only for Windows & Mac OS, it may or may not work on other OS
 > Program Status: 100% Working
 '''
 

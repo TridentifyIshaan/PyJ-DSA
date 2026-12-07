@@ -1,8 +1,9 @@
 '''
 > Date Created: 31/07/2025
+> Dates of Update: 07/12/2026
 > Author: Ishaan Rastogi
 > Purpose: A file contains a word 'Donkey' multiple times. You need to write a program which replace this word with ##### by updating the same file.
-> Operating System: This is only for Windows OS, it may or may not work on other OS
+> Operating System: This is only for Windows & Mac OS, it may or may not work on other OS
 > Program Status: 100% Working
 '''
 

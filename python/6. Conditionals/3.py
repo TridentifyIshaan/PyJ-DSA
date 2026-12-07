@@ -1,10 +1,11 @@
 '''
 > Date Created: 18/07/2025
+> Dates of Update: 07/12/2026
 > Author: Ishaan Rastogi
 > Purpose: To write a python program to satisfy the requirements of the task.
 A student is required to secure minimum 30% marks to pass in End Semester Examination and
 minimum aggregate marks of 35% to pass the course.
-> Operating System: This is only for Windows OS, it may or may not work on other OS
+> Operating System: This is only for Windows & Mac OS, it may or may not work on other OS
 > Program Status: 100% Working
 '''
 

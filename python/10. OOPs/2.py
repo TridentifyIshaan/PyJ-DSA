@@ -1,8 +1,9 @@
 '''
 > Date Created: 14/08/2025
+> Dates of Update: 07/12/2026
 > Author: Ishaan Rastogi
 > Purpose: To show concept of self parameter in Python Classes
-> Operating System: This is only for Windows OS, it may or may not work on other OS
+> Operating System: This is only for Windows & Mac OS, it may or may not work on other OS
 > Program Status: 100% Working
 '''
 

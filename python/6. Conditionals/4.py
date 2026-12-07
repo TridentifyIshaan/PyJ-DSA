@@ -1,11 +1,12 @@
 '''
 > Date Created: 18/07/2025
+> Dates of Update: 07/12/2026
 > Author: Ishaan Rastogi
 > Purpose: To write a python program to satisfy the requirements of the task.
 A spam comment is defined as a text containing following words:
 "Make a lot of money", "buy now", "click this", "subscribe this"
 Write a program to check if a comment is spam or not.
-> Operating System: This is only for Windows OS, it may or may not work on other OS
+> Operating System: This is only for Windows & Mac OS, it may or may not work on other OS
 > Program Status: 100% Working
 '''
 
