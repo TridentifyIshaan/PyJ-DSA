@@ -3,16 +3,17 @@
 > Dates of Update: 13/09/2026, 07/12/2026
 > Author: Ishaan Rastogi
 > Purpose: To check if a number is palindrome or not.
+> Problem Links: https://leetcode.com/problems/palindrome-number/
 > Operating System: This is only for Windows & Mac OS, it may or may not work on other OS
 > Program Status: 100% Working
 '''
 
 # Number palindrome
-def isPalindrome(num, result=0):
-    n = num # saving so that we can keep the original value also along with the reversed number
+def isPalindrome(x, result=0):
+    num = x # saving so that we can keep the original value also along with the reversed number
     while (num>0):
         id = num%10 # last digit
         result = result * 10 + id # appending last digit first
         num = num//10 # removing last digit
-    return result==n
+    return result==x
 print(isPalindrome(12321))

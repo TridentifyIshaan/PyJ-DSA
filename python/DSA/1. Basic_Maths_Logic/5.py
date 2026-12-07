@@ -1,23 +1,18 @@
 '''
-> Date Created: 01/08/2026
-> Dates of Update: 13/09/2026, 07/12/2026
+> Date Created: 07/12/2026
 > Author: Ishaan Rastogi
-> Purpose: To check if a number is armstrong or not.
+> Purpose: To check if a number is palindrome or not. Ignore negative sign of numbers.
+> Problem Links: https://www.geeksforgeeks.org/problems/palindrome0746/1
 > Operating System: This is only for Windows & Mac OS, it may or may not work on other OS
 > Program Status: 100% Working
 '''
 
-from math import log10
-
-# counting length of a number
-def count_digits(num):
-    return int(log10(num)+1)
-
-def isArmstrong(num, sum=0):
-    n = num
-    while (n>0):
-        id = n%10 # last digit
-        sum = sum + id ** count_digits(num) # sum of power of individual digit but in reverse
-        n = n//10 # removing last digit
-    return sum==num
-print(isArmstrong(1634))
+def isPalindrome(n, result=0):
+    n = abs(n)
+    num = n # saving so that we can keep the original value also along with the reversed number
+    while (num>0):
+        id = num%10 # last digit
+        result = result * 10 + id # appending last digit first
+        num = num//10 # removing last digit
+    return result==n
+print(isPalindrome(-12321))
