@@ -220,6 +220,7 @@
 | 5 | [5.py](python/DSA/4.%20Functional%20Recursion/5.py) | To check if a string is palindrome or not using recursion | 07/12/2026 | N/A |
 | 6 | [6.py](python/DSA/4.%20Functional%20Recursion/6.py) | To check if a string is palindrome with alphanumeric and punctuation cases using recursion | 07/12/2026 | N/A |
 | 7 | [7.py](python/DSA/4.%20Functional%20Recursion/7.py) | To check if a string is palindrome with alphanumeric and punctuation cases using while loop | 07/12/2026 | N/A |
+| 8 | [8.py](python/DSA/4.%20Functional%20Recursion/8.py) | To find the fibonacci number | 07/12/2026 | N/A |
 
 #### Projects
 
