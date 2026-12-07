@@ -177,10 +177,11 @@
 | 2 | [2.py](python/DSA/1.%20Basic_Maths_Logic/2.py) | To count the digits of a non-negative number using log. | 01/08/2026 | 07/12/2026 |
 | 3 | [3.py](python/DSA/1.%20Basic_Maths_Logic/3.py) | To reverse a number | 01/08/2026 | 07/12/2026 |
 | 4 | [4.py](python/DSA/1.%20Basic_Maths_Logic/4.py) | To check if a number is palindrome or not. | 01/08/2026 | 07/12/2026 |
-| 5 | [5.py](python/DSA/1.%20Basic_Maths_Logic/5.py) | To check if a number is armstrong or not. | 01/08/2026 | 07/12/2026 |
-| 6 | [6.py](python/DSA/1.%20Basic_Maths_Logic/6.py) | To print all the factors of a number. | 01/08/2026 | 07/12/2026 |
-| 7 | [7.py](python/DSA/1.%20Basic_Maths_Logic/7.py) | To print all the factors of a number by better solution. | 01/08/2026 | 07/12/2026 |
-| 8 | [8.py](python/DSA/1.%20Basic_Maths_Logic/8.py) | To print all the factors of a number by optimal solution. | 01/08/2026 | 07/12/2026 |
+| 5 | [5.py](python/DSA/1.%20Basic_Maths_Logic/5.py) | To check if a number is palindrome or not. Ignore negative sign of numbers. | 07/12/2026 | N/A |
+| 6 | [6.py](python/DSA/1.%20Basic_Maths_Logic/6.py) | To check if a number is armstrong or not. | 01/08/2026 | 07/12/2026 |
+| 7 | [7.py](python/DSA/1.%20Basic_Maths_Logic/7.py) | To print all the factors of a number. | 01/08/2026 | 07/12/2026 |
+| 8 | [8.py](python/DSA/1.%20Basic_Maths_Logic/8.py) | To print all the factors of a number by better solution. | 01/08/2026 | 07/12/2026 |
+| 9 | [9.py](python/DSA/1.%20Basic_Maths_Logic/9.py) | To print all the factors of a number by optimal solution. | 01/08/2026 | 07/12/2026 |
 
 #### DSA/2. Hashing Basics
 
@@ -215,6 +216,10 @@
 | 1 | [1.py](python/DSA/4.%20Functional%20Recursion/1.py) | To find factorial of a number | 15/09/2026 | 07/12/2026 |
 | 2 | [2.py](python/DSA/4.%20Functional%20Recursion/2.py) | To reverse a list/array using recursion | 15/09/2026 | 07/12/2026 |
 | 3 | [3.py](python/DSA/4.%20Functional%20Recursion/3.py) | To reverse a list/array using while loop | 15/09/2026 | 07/12/2026 |
+| 4 | [4.py](python/DSA/4.%20Functional%20Recursion/4.py) | To check if a string is palindrome or not using while loop | 07/12/2026 | N/A |
+| 5 | [5.py](python/DSA/4.%20Functional%20Recursion/5.py) | To check if a string is palindrome or not using recursion | 07/12/2026 | N/A |
+| 6 | [6.py](python/DSA/4.%20Functional%20Recursion/6.py) | To check if a string is palindrome with alphanumeric and punctuation cases using recursion | 07/12/2026 | N/A |
+| 7 | [7.py](python/DSA/4.%20Functional%20Recursion/7.py) | To check if a string is palindrome with alphanumeric and punctuation cases using while loop | 07/12/2026 | N/A |
 
 #### Projects
 

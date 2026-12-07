@@ -3,7 +3,9 @@
 > Dates of Update: 13/09/2026, 07/12/2026
 > Author: Ishaan Rastogi
 > Purpose: To check if a number is palindrome or not.
-> Problem Links: https://leetcode.com/problems/palindrome-number/
+> Problem Links:
+    - https://leetcode.com/problems/palindrome-number/
+    - https://takeuforward.org/practice/dsa/palindrome-number
 > Operating System: This is only for Windows & Mac OS, it may or may not work on other OS
 > Program Status: 100% Working
 '''
