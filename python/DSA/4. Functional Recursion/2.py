@@ -3,6 +3,11 @@
 > Dates of Update: 07/12/2026
 > Author: Ishaan Rastogi
 > Purpose: To reverse a list/array using recursion
+> Problem Links:
+  - https://www.geeksforgeeks.org/problems/reverse-an-array/1
+  - https://takeuforward.org/practice/dsa/reverse-an-array-beginner
+  - https://www.hackerrank.com/challenges/arrays-ds/problem
+  - https://www.naukri.com/code360/problems/reverse-the-array_1262298
 > Operating System: This is only for Windows & Mac OS, it may or may not work on other OS
 > Program Status: 100% Working
 '''
