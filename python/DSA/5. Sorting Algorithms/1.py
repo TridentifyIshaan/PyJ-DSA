@@ -22,5 +22,5 @@ def selection_sort(nums):
             if nums[j] < nums[min_index]:
                 min_index = j
         nums[i], nums[min_index] = nums[min_index], nums[i]
-    return nums
-print(selection_sort(nums))
+selection_sort(nums)
+print(nums)

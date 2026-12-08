@@ -3,7 +3,6 @@
 > Dates of Update: 
 > Author: Ishaan Rastogi
 > Purpose: To perform selection sort in descending order
-> Problem links:
 > Operating System: This is only for Windows & Mac OS, it may or may not work on other OS
 > Program Status: 100% Working
 '''
@@ -18,5 +17,5 @@ def selection_sort(nums):
             if nums[j] > nums[max]:
                 max = j
         nums[i], nums[max] = nums[max], nums[i]
-    return nums
-print(selection_sort(nums))
+selection_sort(nums)
+print(nums)
