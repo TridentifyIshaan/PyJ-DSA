@@ -240,6 +240,14 @@
 | 12 | [12.py](python/DSA/5.%20Sorting%20Algorithms/12.py) | To do merge sort on an array when l(lowest position of array) & r(highest position of array) are given | 08/12/2026 | N/A |
 | 13 | [13.py](python/DSA/5.%20Sorting%20Algorithms/13.py) | To do quick sort | 09/12/2026 | N/A |
 
+#### DSA/6. Arrays_Lists
+
+| S. No. | File Name | Purpose | Date Created | Latest Update |
+| --- | --- | --- | --- | --- |
+| 1 | [1.py](python/DSA/6.%20Arrays_Lists/1.py) | To find the largest number in a array | 09/12/2026 | N/A |
+| 2 | [2.py](python/DSA/6.%20Arrays_Lists/2.py) | To find the 2nd largest number in a array | 09/12/2026 | N/A |
+| 3 | [3.py](python/DSA/6.%20Arrays_Lists/3.py) | To find the 2nd largest number in a array in most optimal way (single pass) | 09/12/2026 | N/A |
+
 #### Projects
 
 | S. No. | File Name | Purpose | Date Created | Latest Update |
