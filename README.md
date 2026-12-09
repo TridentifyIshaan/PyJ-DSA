@@ -247,6 +247,10 @@
 | 1 | [1.py](python/DSA/6.%20Arrays_Lists/1.py) | To find the largest number in a array | 09/12/2026 | N/A |
 | 2 | [2.py](python/DSA/6.%20Arrays_Lists/2.py) | To find the 2nd largest number in a array | 09/12/2026 | N/A |
 | 3 | [3.py](python/DSA/6.%20Arrays_Lists/3.py) | To find the 2nd largest number in a array in most optimal way (single pass) | 09/12/2026 | N/A |
+| 4 | [4.py](python/DSA/6.%20Arrays_Lists/4.py) | To find the smallest number in a array | 09/12/2026 | N/A |
+| 5 | [5.py](python/DSA/6.%20Arrays_Lists/5.py) | To find the 2nd smallest number in a array | 09/12/2026 | N/A |
+| 6 | [6.py](python/DSA/6.%20Arrays_Lists/6.py) | To find the 2nd smallest number in a array in most optimal way (single pass) | 09/12/2026 | N/A |
+| 7 | [7.py](python/DSA/6.%20Arrays_Lists/7.py) | To find Min and Max in an array | 09/12/2026 | N/A |
 
 #### Projects
 

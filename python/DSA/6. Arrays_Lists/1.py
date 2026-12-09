@@ -8,7 +8,6 @@
     - https://takeuforward.org/practice/dsa/largest-elementen
     - https://www.codechef.com/practice/course/arrays/ARRAYS/problems/UWCOI20A?tab=statement
     - https://www.naukri.com/code360/problems/largest-element-in-the-array-largest-element-in-the-array_5026279?leftPanelTabValue=PROBLEM
-
 > Operating System: This is only for Windows & Mac OS, it may or may not work on other OS
 > Program Status: 100% Working
 '''
