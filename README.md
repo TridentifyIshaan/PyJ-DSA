@@ -228,6 +228,17 @@
 | --- | --- | --- | --- | --- |
 | 1 | [1.py](python/DSA/5.%20Sorting%20Algorithms/1.py) | To perform selection sort in ascending order | 08/12/2026 | N/A |
 | 2 | [2.py](python/DSA/5.%20Sorting%20Algorithms/2.py) | To perform selection sort in descending order | 08/12/2026 | N/A |
+| 3 | [3.py](python/DSA/5.%20Sorting%20Algorithms/3.py) | To perform bubble sort in ascending order | 08/12/2026 | N/A |
+| 4 | [4.py](python/DSA/5.%20Sorting%20Algorithms/4.py) | To perform bubble sort in descending order | 08/12/2026 | N/A |
+| 5 | [5.py](python/DSA/5.%20Sorting%20Algorithms/5.py) | To optimize bubble sort in ascending order for best case | 08/12/2026 | N/A |
+| 6 | [6.py](python/DSA/5.%20Sorting%20Algorithms/6.py) | To optimize bubble sort in descending order for best case | 08/12/2026 | N/A |
+| 7 | [7.py](python/DSA/5.%20Sorting%20Algorithms/7.py) | To count number of swaps in bubble sort and print first and last element of sorted array | 08/12/2026 | N/A |
+| 8 | [8.py](python/DSA/5.%20Sorting%20Algorithms/8.py) | To do insertion sort in ascending order | 08/12/2026 | N/A |
+| 9 | [9.py](python/DSA/5.%20Sorting%20Algorithms/9.py) | To do insertion sort in descending order | 08/12/2026 | N/A |
+| 10 | [10.py](python/DSA/5.%20Sorting%20Algorithms/10.py) | Insert a single unsorted element at the end of an otherwise sorted array (arr[n - 1]) into its right position, printing the array state after every shift and final insertion. | 08/12/2026 | N/A |
+| 11 | [11.py](python/DSA/5.%20Sorting%20Algorithms/11.py) | To do merge sort on an array | 08/12/2026 | N/A |
+| 12 | [12.py](python/DSA/5.%20Sorting%20Algorithms/12.py) | To do merge sort on an array when l(lowest position of array) & r(highest position of array) are given | 08/12/2026 | N/A |
+| 13 | [13.py](python/DSA/5.%20Sorting%20Algorithms/13.py) | To do quick sort | 09/12/2026 | N/A |
 
 #### Projects
 
