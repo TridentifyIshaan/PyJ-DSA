@@ -6,7 +6,7 @@
 > Problem link:
     - https://www.geeksforgeeks.org/problems/quick-sort/1
     - https://takeuforward.org/practice/dsa/quick-sorting
-    - https://www.naukri.com/code360/problems/quick-sort_983625?leftPanelTabValue=PROBLEM
+    - https://www.naukri.com/code360/problems/quick-sort_983625
 
 > Operating System: This is only for Windows & Mac OS, it may or may not work on other OS
 > Program Status: 100% Working

@@ -251,6 +251,7 @@
 | 5 | [5.py](python/DSA/6.%20Arrays_Lists/5.py) | To find the 2nd smallest number in a array | 09/12/2026 | N/A |
 | 6 | [6.py](python/DSA/6.%20Arrays_Lists/6.py) | To find the 2nd smallest number in a array in most optimal way (single pass) | 09/12/2026 | N/A |
 | 7 | [7.py](python/DSA/6.%20Arrays_Lists/7.py) | To find Min and Max in an array | 09/12/2026 | N/A |
+| 8 | [8.py](python/DSA/6.%20Arrays_Lists/8.py) | To check if an array is sorted or not | 09/12/2026 | N/A |
 
 #### Projects
 

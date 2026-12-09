@@ -6,7 +6,7 @@
 > Problem link:
     - https://www.geeksforgeeks.org/problems/second-largest3735/1
     - https://takeuforward.org/practice/dsa/second-largest-element
-    - https://www.naukri.com/code360/problems/second-largest-element-in-the-array_873375?leftPanelTabValue=PROBLEM
+    - https://www.naukri.com/code360/problems/second-largest-element-in-the-array_873375
 > Operating System: This is only for Windows & Mac OS, it may or may not work on other OS
 > Program Status: 100% Working
 '''
