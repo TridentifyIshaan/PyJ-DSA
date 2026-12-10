@@ -1,13 +1,12 @@
-# PyJ-DSA
+# Python-DSA
 
 <p align="center">
-	<strong>DSA practice in Java and Python.</strong><br>
+	<strong>DSA practice in Python.</strong><br>
 	A small, tidy workspace for storing problem solutions and keeping the language tracks easy to navigate.
 	This repo also contains OOPs codes in both the programming languages to be stored at one place.
 </p>
 
 <p align="center">
-	<img src="https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white" alt="Java badge">
 	<img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" alt="Python badge">
 	<img src="https://img.shields.io/badge/DSA-0F766E?style=for-the-badge" alt="DSA badge">
 </p>
@@ -265,6 +264,7 @@
 | 19 | [19.py](python/DSA/6.%20Arrays_Lists/A.%20Easy/19.py) | To move zeros to the end of the list | 11/12/2026 | N/A |
 | 20 | [20.py](python/DSA/6.%20Arrays_Lists/A.%20Easy/20.py) | To move zeros to the end of the list in optimal way | 11/12/2026 | N/A |
 | 21 | [21.py](python/DSA/6.%20Arrays_Lists/A.%20Easy/21.py) | To do Linear Search | 11/12/2026 | N/A |
+| 22 | [22.py](python/DSA/6.%20Arrays_Lists/A.%20Easy/22.py) | To merge 2 sorted arrays without duplicates | 11/12/2026 | N/A |
 
 #### Projects
 
@@ -274,44 +274,6 @@
 | 2 | [SWG.py](python/Projects/SWG.py) | To create a game of Snake, Water, Gun using nested if elif else ladder | 31/07/2025 | 07/12/2026 |
 
 ### 2. [Java](src/)
-
-#### 1. Java Basics
-
-| S. No. | File Name | Purpose | Date Created | Latest Update |
-| --- | --- | --- | --- | --- |
-| 1 | [J1.java](src/1.%20Java%20Basics/J1.java) | Basics of Java, Variables, and Data Types | 25/07/2026 | 07/12/2026 |
-| 2 | [J2.java](src/1.%20Java%20Basics/J2.java) | Types of Operators | 17/04/2026 | 07/12/2026 |
-| 3 | [J3.java](src/1.%20Java%20Basics/J3.java) | To showcase input of different datatypes | 18/04/2026 | 07/12/2026 |
-| 4 | [J4.java](src/1.%20Java%20Basics/J4.java) | To showcase conditionals in Java | 18/04/2026 | 07/12/2026 |
-| 5 | [J5.java](src/1.%20Java%20Basics/J5.java) | To showcase loops in java | 18/04/2026 | 07/12/2026 |
-| 6 | [J6.java](src/1.%20Java%20Basics/J6.java) | To print numbers from 1 to n and n to 1 respectively | 20-04-2026 | 07/12/2026 |
-| 7 | [J7.java](src/1.%20Java%20Basics/J7.java) | To print the 10 multiples of n | 20-04-2026 | 07/12/2026 |
-| 8 | [J8.java](src/1.%20Java%20Basics/J8.java) | To print the sum of first n natural numbers | 20-04-2026 | 07/12/2026 |
-| 9 | [J9.java](src/1.%20Java%20Basics/J9.java) | To print all the numbers divisible by 7 within the range of 50 to 100 | 20-04-2026 | 07/12/2026 |
-| 10 | [J10.java](src/1.%20Java%20Basics/J10.java) | To print the prime numbers in range 1 to 100 | 20-04-2026 | 07/12/2026 |
-
-#### 2. Solid Patterns
-
-| S. No. | File Name | Purpose | Date Created | Latest Update |
-| --- | --- | --- | --- | --- |
-| 1 | [J1.java](src/2.%20Solid%20Patterns/J1.java) | To print a solid square pattern | 22/04/2026 | 07/12/2026 |
-| 2 | [J2.java](src/2.%20Solid%20Patterns/J2.java) | To print a solid rectangle pattern | 22/04/2026 | 07/12/2026 |
-| 3 | [J3.java](src/2.%20Solid%20Patterns/J3.java) | To print a right equilateral triangle pattern | 23/04/2026 | 07/12/2026 |
-| 4 | [J4.java](src/2.%20Solid%20Patterns/J4.java) | To print a solid rhombus pattern | 23/04/2026 | 07/12/2026 |
-| 5 | [J5.java](src/2.%20Solid%20Patterns/J5.java) | To print an inverted right equilateral triangle pattern | 23/04/2026 | 07/12/2026 |
-| 6 | [J6.java](src/2.%20Solid%20Patterns/J6.java) | To print a pyramid | 23/04/2026 | 07/12/2026 |
-| 7 | [J7.java](src/2.%20Solid%20Patterns/J7.java) | To print an inverted pyramid | 23/04/2026 | 07/12/2026 |
-| 8 | [J8.java](src/2.%20Solid%20Patterns/J8.java) | To print a solid diamond pattern (pyramid + inverse pyramid) | 24/04/2026 | 07/12/2026 |
-
-#### 3. Hollow Patterns
-
-| S. No. | File Name | Purpose | Date Created | Latest Update |
-| --- | --- | --- | --- | --- |
-| 1 | [J1.java](src/3.%20Hollow%20Patterns/J1.java) | To print hollow square pattern | 24/04/2026 | 07/12/2026 |
-| 2 | [J2.java](src/3.%20Hollow%20Patterns/J2.java) | To print a rectangle hollow pattern | 24/04/2026 | 07/12/2026 |
-| 3 | [J3.java](src/3.%20Hollow%20Patterns/J3.java) | To print a right-angled triangle hollow pattern | 24/04/2026 | 07/12/2026 |
-| 4 | [J4.java](src/3.%20Hollow%20Patterns/J4.java) | To print a hollow pyramid pattern | 24/04/2026 | 07/12/2026 |
-| 5 | [J5.java](src/3.%20Hollow%20Patterns/J5.java) | To print a hollow diamond pattern (pyramid + inverse pyramid) | 24/04/2026 | 07/12/2026 |
 
 ## Repository Map
 
