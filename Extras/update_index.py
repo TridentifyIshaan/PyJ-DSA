@@ -1,6 +1,6 @@
 '''
 > Date Created: 18/04/2026
-> Dates of Update: 07/12/2026
+> Dates of Update: 07/12/2026, 11/12/2026
 > Author: Ishaan Rastogi
 > Purpose: Script to quickly update the Quick Index in README.md
 > Operating System: This is only for Windows & Mac OS, it may or may not work on other OS
@@ -72,16 +72,22 @@ def natural_key(text):
     """
     return [f"{int(c):06d}" if c.isdigit() else c.lower() for c in re.split(r'(\d+)', str(text))]
 
-def get_markdown_for_dir(base_dir_path, ext_list, project_root):
+def get_markdown_for_dir(base_dir_path, ext_list, project_root, exclude_dirs=None):
     path = project_root / base_dir_path
-    if not path.exists(): 
+    if not path.exists():
         return ""
-    
+
+    excluded = {d.lower() for d in (exclude_dirs or ())}
+
     # 1. Collect all matching files traversing the tree
     files = []
     for ext in ext_list:
-        files.extend(path.rglob(f"*{ext}"))
-        
+        for f in path.rglob(f"*{ext}"):
+            rel_parts = f.relative_to(path).parts
+            if rel_parts and rel_parts[0].lower() in excluded:
+                continue
+            files.append(f)
+
     # 2. Group files by immediate relative directory acting as heading
     grouped_files = {}
     for f in files:
@@ -92,40 +98,40 @@ def get_markdown_for_dir(base_dir_path, ext_list, project_root):
                 group_name = "(Root)"
         except ValueError:
             group_name = "(Root)"
-            
+
         if group_name not in grouped_files:
             grouped_files[group_name] = []
         grouped_files[group_name].append(f)
-        
+
     # 3. Sort groups and prioritize "(Root)" folder if it exists
     groups = sorted(list(grouped_files.keys()), key=natural_key)
     if "(Root)" in groups:
         groups.remove("(Root)")
         groups.insert(0, "(Root)")
-        
+
     output = ""
     # 4. Generate markdown tables for each group
     for group in groups:
         if group != "(Root)":
             output += f"#### {group}\n\n"
-            
-        group_files = sorted(grouped_files[group], key=lambda f: natural_key(f.name))
-        
-        table = "| S. No. | File Name | Purpose | Date Created | Latest Update |\n| --- | --- | --- | --- | --- |\n"
+
+        group_files = sorted(grouped_files[group], key=lambda f: (natural_key(f.stem), f.suffix.lower()))
+
+        table = "| S. No. | Purpose | Date |\n| --- | --- | --- |\n"
         s_no = 1
         for f_path in group_files:
             purpose, date_created, latest_update = parse_file(f_path)
-            display_name = f_path.name
-            
+            display_date = latest_update if latest_update != "N/A" else date_created
+
             # Absolute to relative URL format for correct Markdown hyperlink
             rel_path = str(f_path.relative_to(project_root))
             link = rel_path.replace('\\', '/').replace(" ", "%20")
-            
-            table += f"| {s_no} | [{display_name}]({link}) | {purpose} | {date_created} | {latest_update} |\n"
+
+            table += f"| [{s_no}]({link}) | {purpose} | {display_date} |\n"
             s_no += 1
-            
+
         output += table + "\n"
-        
+
     return output
 
 def update_readme():
@@ -156,12 +162,23 @@ def update_readme():
             print("'## Repository Map' not found in README.md")
             return
         
-        # Build new index contents 
-        new_index = "\n\n### 1. [Python](python/)\n\n"
-        new_index += get_markdown_for_dir("python", [".py"], project_root)
-        
-        new_index += "### 2. [Java](src/)\n\n"
-        new_index += get_markdown_for_dir("src", [".java"], project_root)
+        # Build new index contents
+        new_index = (
+            "\n\n**Sections:** "
+            "[1. Data Structures & Algorithms](#1-data-structures--algorithms) · "
+            "[2. Python Fundamentals & OOPs](#2-python-fundamentals--oops) · "
+            "[3. Practice Projects](#3-practice-projects) · "
+            "[Repository Map](#repository-map)\n\n"
+        )
+
+        new_index += "### 1. [Data Structures & Algorithms](python/DSA/)\n\n"
+        new_index += get_markdown_for_dir("python/DSA", [".py"], project_root)
+
+        new_index += "### 2. [Python Fundamentals & OOPs](python/)\n\n"
+        new_index += get_markdown_for_dir("python", [".py"], project_root, exclude_dirs={"DSA", "Practice Projects"})
+
+        new_index += "### 3. [Practice Projects](python/Practice%20Projects/)\n\n"
+        new_index += get_markdown_for_dir("python/Practice Projects", [".py"], project_root)
         
         # Inject our generated layout back between markers
         updated_content = content[:start_idx] + new_index + content[end_idx:]

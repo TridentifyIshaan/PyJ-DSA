@@ -11,5 +11,7 @@
 
 arr1 = [1, 1, 1, 2, 4, 6, 7]
 arr2 = [1, 2, 3, 6, 7, 8, 9, 10]
+n = len(arr1)
+m = len(arr2)
 def union(arr1, arr2):
     
