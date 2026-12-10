@@ -255,6 +255,12 @@
 | 9 | [9.py](python/DSA/6.%20Arrays_Lists/A.%20Easy/9.py) | To remove duplicates from a sorted array and return number of unique elements | 10/12/2026 | N/A |
 | 10 | [10.py](python/DSA/6.%20Arrays_Lists/A.%20Easy/10.py) | To remove duplicates from a sorted array and return number of unique elements in optimal way | 10/12/2026 | N/A |
 | 11 | [11.py](python/DSA/6.%20Arrays_Lists/A.%20Easy/11.py) | To remove duplicates from a sorted array and return array of unique numbers | 10/12/2026 | N/A |
+| 12 | [12.py](python/DSA/6.%20Arrays_Lists/A.%20Easy/12.py) | To right rotate array by one | 10/12/2026 | N/A |
+| 13 | [13.py](python/DSA/6.%20Arrays_Lists/A.%20Easy/13.py) | To right rotate array by K places | 10/12/2026 | N/A |
+| 14 | [14.py](python/DSA/6.%20Arrays_Lists/A.%20Easy/14.py) | To right rotate array by K places in optimal way with slicing | 10/12/2026 | N/A |
+| 15 | [15.py](python/DSA/6.%20Arrays_Lists/A.%20Easy/15.py) | To right rotate array by K places in optimal way without slicing | 10/12/2026 | N/A |
+| 16 | [16.py](python/DSA/6.%20Arrays_Lists/A.%20Easy/16.py) | To left rotate array by one | 10/12/2026 | N/A |
+| 17 | [17.py](python/DSA/6.%20Arrays_Lists/A.%20Easy/17.py) | To left rotate array by K places in optimal way without slicing | 10/12/2026 | N/A |
 
 #### Projects
 
