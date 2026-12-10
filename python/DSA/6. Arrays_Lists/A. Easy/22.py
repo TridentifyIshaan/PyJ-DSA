@@ -2,9 +2,10 @@
 > Date Created: 11/12/2026
 > Dates of Update: 
 > Author: Ishaan Rastogi
-> Purpose: To merge 2 sorted arrays with duplicates
+> Purpose: To merge 2 sorted arrays without duplicates
 > Problem Link:
-    - https://www.codechef.com/practice/course/arrays-intermediate/ARRAYSP04/problems/MERGESORTED
+    - https://www.geeksforgeeks.org/problems/union-of-two-sorted-arrays-1587115621/1
+    
 > Operating System: This is only for Windows & Mac OS, it may or may not work on other OS
 > Program Status: 100% Working
 '''
@@ -19,18 +20,22 @@ def union(arr1, arr2):
     result = []
     while i < n and j < m:
         if arr1[i] < arr2[j]:
-            result.append(arr1[i])
+            if len(result) == 0 or result[-1] != arr1[i]:
+                result.append(arr1[i])
             i+=1
         else:
-            result.append(arr2[j])
+            if len(result) == 0 or result[-1] != arr2[j]:
+                result.append(arr2[j])
             j+=1
     # When only i is remaining
     while i < n:
-        result.append(arr1[i])
+        if len(result) == 0 or result[-1] != arr1[i]:
+            result.append(arr1[i])
         i+=1
     # When only j is remaining
     while j < m:
-        result.append(arr2[j])
+        if len(result) == 0 or result[-1] != arr2[j]:
+            result.append(arr2[j])
         j+=1
     return result
 print(union(arr1, arr2))

@@ -121,6 +121,9 @@
 | [20](python/DSA/6.%20Arrays_Lists/A.%20Easy/20.py) | To move zeros to the end of the list in optimal way | 11/12/2026 |
 | [21](python/DSA/6.%20Arrays_Lists/A.%20Easy/21.py) | To do Linear Search | 11/12/2026 |
 | [22](python/DSA/6.%20Arrays_Lists/A.%20Easy/22.py) | To merge 2 sorted arrays without duplicates | 11/12/2026 |
+| [23](python/DSA/6.%20Arrays_Lists/A.%20Easy/23.py) | To merge 2 sorted arrays with duplicates | 11/12/2026 |
+| [24](python/DSA/6.%20Arrays_Lists/A.%20Easy/24.py) | To merge 2 sorted arrays with duplicates but in-place | 11/12/2026 |
+| [25](python/DSA/6.%20Arrays_Lists/A.%20Easy/25.py) | To merge 2 sorted arrays without using any extra space (in-place split into a and b) | 11/12/2026 |
 
 ### 2. [Python Fundamentals & OOPs](python/)
 
