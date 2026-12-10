@@ -261,6 +261,9 @@
 | 15 | [15.py](python/DSA/6.%20Arrays_Lists/A.%20Easy/15.py) | To right rotate array by K places in optimal way without slicing | 10/12/2026 | N/A |
 | 16 | [16.py](python/DSA/6.%20Arrays_Lists/A.%20Easy/16.py) | To left rotate array by one | 10/12/2026 | N/A |
 | 17 | [17.py](python/DSA/6.%20Arrays_Lists/A.%20Easy/17.py) | To left rotate array by K places in optimal way without slicing | 10/12/2026 | N/A |
+| 18 | [18.py](python/DSA/6.%20Arrays_Lists/A.%20Easy/18.py) | To check if an array is sorted even if it is rotated | 11/12/2026 | N/A |
+| 19 | [19.py](python/DSA/6.%20Arrays_Lists/A.%20Easy/19.py) | To move zeros to the end of the list | 11/12/2026 | N/A |
+| 20 | [20.py](python/DSA/6.%20Arrays_Lists/A.%20Easy/20.py) | To move zeros to the end of the list in optimal way | 11/12/2026 | N/A |
 
 #### Projects
 
