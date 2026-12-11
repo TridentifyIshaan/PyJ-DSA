@@ -1,11 +1,11 @@
 '''
 > Date Created: 08/12/2026
-> Dates of Update: 
+> Dates of Update: 11/12/2026
 > Author: Ishaan Rastogi
 > Purpose: To do merge sort on an array
 > Problem link:
     - https://takeuforward.org/practice/dsa/merge-sorting
-    - https://leetcode.com/problems/sort-an-array/description/?envType=problem-list-v2&envId=merge-sort
+    - https://leetcode.com/problems/sort-an-array
     - https://www.naukri.com/code360/problems/merge-sort_920442
     - https://www.codechef.com/learn/course/college-design-analysis-algorithms/CPDAA03/problems/DAA012
 > Operating System: This is only for Windows & Mac OS, it may or may not work on other OS

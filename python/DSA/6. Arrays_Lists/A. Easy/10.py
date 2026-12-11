@@ -1,10 +1,10 @@
 '''
 > Date Created: 10/12/2026
-> Dates of Update: 
+> Dates of Update: 11/12/2026
 > Author: Ishaan Rastogi
 > Purpose: To remove duplicates from a sorted array and return number of unique elements in optimal way
 > Problem link:
-    - https://leetcode.com/problems/remove-duplicates-from-sorted-array/description/
+    - https://leetcode.com/problems/remove-duplicates-from-sorted-array
     - https://takeuforward.org/practice/dsa/remove-duplicates-from-sorted-array
     - https://www.codechef.com/practice/course/arrays-intermediate/ARRAYSP04/problems/REMOVEDUPLIC
 > Operating System: This is only for Windows & Mac OS, it may or may not work on other OS

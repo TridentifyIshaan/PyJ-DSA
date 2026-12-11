@@ -4,7 +4,7 @@
 > Author: Ishaan Rastogi
 > Purpose: To move zeros to the end of the list in optimal way
 > Problem Link:
-    - https://leetcode.com/problems/move-zeroes/description/
+    - https://leetcode.com/problems/move-zeroes
     - https://www.geeksforgeeks.org/problems/move-all-zeroes-to-end-of-array0751/1
     - https://takeuforward.org/practice/dsa/move-zeros-to-end
     - https://www.naukri.com/code360/problems/interview-shuriken-41-move-zeroes-to-end_240143

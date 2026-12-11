@@ -1,10 +1,10 @@
 '''
 > Date Created: 10/12/2026
-> Dates of Update: 
+> Dates of Update: 11/12/2026
 > Author: Ishaan Rastogi
 > Purpose: To right rotate array by K places in optimal way without slicing
 > Problem Link:
-    - https://leetcode.com/problems/rotate-array/description/
+    - https://leetcode.com/problems/rotate-array
     - https://www.geeksforgeeks.org/problems/rotate-array-clockwise/1
 > Operating System: This is only for Windows & Mac OS, it may or may not work on other OS
 > Program Status: 100% Working

@@ -13,8 +13,7 @@
 # T.C = O(min(n, m) + (n log n + m log m))
 # S.C = O(1)
 
-a = [1, 1, 1, 2, 4, 6, 7]
-b = [1, 2, 3, 6, 7, 8, 9, 10]
+arr = 
 
 def mergeArrays(a, b):
     n = len(a)

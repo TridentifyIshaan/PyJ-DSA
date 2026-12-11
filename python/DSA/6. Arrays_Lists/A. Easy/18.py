@@ -4,7 +4,7 @@
 > Author: Ishaan Rastogi
 > Purpose: To check if an array is sorted even if it is rotated
 > Problem Link:
-    - https://leetcode.com/problems/check-if-array-is-sorted-and-rotated/description/
+    - https://leetcode.com/problems/check-if-array-is-sorted-and-rotated
     - https://www.codechef.com/practice/course/arrays-intermediate/ARRAYSP04/problems/ARRAYSORTED
 > Operating System: This is only for Windows & Mac OS, it may or may not work on other OS
 > Program Status: 100% Working
