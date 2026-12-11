@@ -91,7 +91,7 @@
 | [8](python/DSA/5.%20Sorting%20Algorithms/8.py) | To do insertion sort in ascending order | 08/12/2026 |
 | [9](python/DSA/5.%20Sorting%20Algorithms/9.py) | To do insertion sort in descending order | 08/12/2026 |
 | [10](python/DSA/5.%20Sorting%20Algorithms/10.py) | Insert a single unsorted element at the end of an otherwise sorted array (arr[n - 1]) into its right position, printing the array state after every shift and final insertion. | 08/12/2026 |
-| [11](python/DSA/5.%20Sorting%20Algorithms/11.py) | To do merge sort on an array | 08/12/2026 |
+| [11](python/DSA/5.%20Sorting%20Algorithms/11.py) | To do merge sort on an array | 11/12/2026 |
 | [12](python/DSA/5.%20Sorting%20Algorithms/12.py) | To do merge sort on an array when l(lowest position of array) & r(highest position of array) are given | 08/12/2026 |
 | [13](python/DSA/5.%20Sorting%20Algorithms/13.py) | To do quick sort | 09/12/2026 |
 
@@ -108,12 +108,12 @@
 | [7](python/DSA/6.%20Arrays_Lists/A.%20Easy/7.py) | To find Min and Max in an array | 09/12/2026 |
 | [8](python/DSA/6.%20Arrays_Lists/A.%20Easy/8.py) | To check if an array is sorted or not | 09/12/2026 |
 | [9](python/DSA/6.%20Arrays_Lists/A.%20Easy/9.py) | To remove duplicates from a sorted array and return number of unique elements | 10/12/2026 |
-| [10](python/DSA/6.%20Arrays_Lists/A.%20Easy/10.py) | To remove duplicates from a sorted array and return number of unique elements in optimal way | 10/12/2026 |
+| [10](python/DSA/6.%20Arrays_Lists/A.%20Easy/10.py) | To remove duplicates from a sorted array and return number of unique elements in optimal way | 11/12/2026 |
 | [11](python/DSA/6.%20Arrays_Lists/A.%20Easy/11.py) | To remove duplicates from a sorted array and return array of unique numbers | 10/12/2026 |
 | [12](python/DSA/6.%20Arrays_Lists/A.%20Easy/12.py) | To right rotate array by one | 10/12/2026 |
 | [13](python/DSA/6.%20Arrays_Lists/A.%20Easy/13.py) | To right rotate array by K places | 10/12/2026 |
 | [14](python/DSA/6.%20Arrays_Lists/A.%20Easy/14.py) | To right rotate array by K places in optimal way with slicing | 10/12/2026 |
-| [15](python/DSA/6.%20Arrays_Lists/A.%20Easy/15.py) | To right rotate array by K places in optimal way without slicing | 10/12/2026 |
+| [15](python/DSA/6.%20Arrays_Lists/A.%20Easy/15.py) | To right rotate array by K places in optimal way without slicing | 11/12/2026 |
 | [16](python/DSA/6.%20Arrays_Lists/A.%20Easy/16.py) | To left rotate array by one | 10/12/2026 |
 | [17](python/DSA/6.%20Arrays_Lists/A.%20Easy/17.py) | To left rotate array by K places in optimal way without slicing | 10/12/2026 |
 | [18](python/DSA/6.%20Arrays_Lists/A.%20Easy/18.py) | To check if an array is sorted even if it is rotated | 11/12/2026 |
@@ -124,6 +124,10 @@
 | [23](python/DSA/6.%20Arrays_Lists/A.%20Easy/23.py) | To merge 2 sorted arrays with duplicates | 11/12/2026 |
 | [24](python/DSA/6.%20Arrays_Lists/A.%20Easy/24.py) | To merge 2 sorted arrays with duplicates but in-place | 11/12/2026 |
 | [25](python/DSA/6.%20Arrays_Lists/A.%20Easy/25.py) | To merge 2 sorted arrays without using any extra space (in-place split into a and b) | 11/12/2026 |
+| [26](python/DSA/6.%20Arrays_Lists/A.%20Easy/26.py) | To find missing number in array | 11/12/2026 |
+| [27](python/DSA/6.%20Arrays_Lists/A.%20Easy/27.py) | To find missing number in array using dictionary | 11/12/2026 |
+| [28](python/DSA/6.%20Arrays_Lists/A.%20Easy/28.py) | To find missing number in array in optimal way | 11/12/2026 |
+| [29](python/DSA/6.%20Arrays_Lists/A.%20Easy/29.py) | To find maximum consecutive ones | 11/12/2026 |
 
 ### 2. [Python Fundamentals & OOPs](python/)
 
