@@ -129,6 +129,13 @@
 | [28](python/DSA/6.%20Arrays_Lists/A.%20Easy/28.py) | To find missing number in array in optimal way | 11/12/2026 |
 | [29](python/DSA/6.%20Arrays_Lists/A.%20Easy/29.py) | To find maximum consecutive ones | 11/12/2026 |
 
+#### 6. Arrays_Lists/B. Medium
+
+| S. No. | Purpose | Date |
+| --- | --- | --- |
+| [1](python/DSA/6.%20Arrays_Lists/B.%20Medium/1.py) | To find two sum | 12/12/2026 |
+| [2](python/DSA/6.%20Arrays_Lists/B.%20Medium/2.py) | To find two sum in optimal way (dictionary) | 12/12/2026 |
+
 ### 2. [Python Fundamentals & OOPs](python/)
 
 #### 1. Modules, Comments, Pip
